@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autopearlcatch",
+  "version": "1.0.0+26.1.2",
+  "name": "Auto Pearl Catch",
+  "description": "Otomatis mengejar ender pearl dengan wind charge.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.pearlcatch.AutoPearlCatch"] },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "~26.1.2",
+    "fabric-api": "*",
+    "java": ">=25"
+  }
+}
